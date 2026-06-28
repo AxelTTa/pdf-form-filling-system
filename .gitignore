@@ -1,0 +1,23 @@
+# Local environment
+.env
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Third-party PDFs and generated visual artifacts.
+# Use scripts/download_forms.sh to fetch public test forms locally.
+*.pdf
+*.png
+
+# Generated outputs
+data/results/
+edited_with_system/
+edited_manually/
+review/
+
+# Local caches / OS noise
+.DS_Store
+.pytest_cache/
+.mypy_cache/
+

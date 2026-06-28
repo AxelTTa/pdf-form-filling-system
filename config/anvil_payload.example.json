@@ -1,0 +1,29 @@
+{
+  "title": "Insurance Application Test Fill",
+  "fontSize": 9,
+  "textColor": "#111111",
+  "useInteractiveFields": true,
+  "data": {
+    "namedInsured": "Acme Rail & Transit Services LLC",
+    "applicantName": "Acme Rail & Transit Services LLC",
+    "contactPerson": "Jordan Lee",
+    "address": {
+      "street1": "123 Market Street",
+      "street2": "Suite 400",
+      "city": "San Francisco",
+      "state": "CA",
+      "zip": "94105"
+    },
+    "phone": "(415) 555-0198",
+    "email": "jordan.lee@example.com",
+    "website": "https://example.com",
+    "businessDescription": "Railroad right-of-way maintenance and consulting",
+    "yearsInBusiness": "8",
+    "effectiveDate": "2026-07-01",
+    "expirationDate": "2027-07-01",
+    "priorCoverageDeclined": false,
+    "priorLosses": false,
+    "bankruptciesOrLiens": false,
+    "generalLiabilityLimit": "$1,000,000 each occurrence / $2,000,000 aggregate"
+  }
+}

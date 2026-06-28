@@ -1,0 +1,10 @@
+[mcp_servers.reducto]
+command = "uvx"
+args = ["mcp-server-reducto"]
+
+[mcp_servers.reducto.env]
+REDUCTO_API_KEY = "replace-with-your-key-or-run-uvx-mcp-server-reducto---login"
+
+[mcp_servers.anvil]
+command = "npx"
+args = ["-y", "mcp-remote", "https://mcp.useanvil.com"]

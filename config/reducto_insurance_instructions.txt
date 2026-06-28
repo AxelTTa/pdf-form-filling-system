@@ -1,0 +1,28 @@
+Fill the attached insurance application with this test data. Do not sign the form. Do not fill signature fields. Leave fields blank if the instruction is ambiguous.
+
+Applicant / insured:
+- Named insured: Acme Rail & Transit Services LLC
+- Mailing address: 123 Market Street, Suite 400, San Francisco, CA 94105
+- Contact person: Jordan Lee
+- Phone: (415) 555-0198
+- Email: jordan.lee@example.com
+- Website: https://example.com
+
+Operations:
+- Business description: Railroad right-of-way maintenance and consulting
+- Years in business: 8
+- Requested effective date: 07/01/2026
+- Requested expiration date: 07/01/2027
+
+Risk answers:
+- No prior coverage has been cancelled, declined, or non-renewed.
+- No bankruptcies, liens, or pending bankruptcies.
+- No known losses in the past five years.
+- If a yes/no pair is present for those questions, check No.
+
+Limits:
+- General liability requested limit: $1,000,000 each occurrence / $2,000,000 aggregate.
+
+Final instructions:
+- Do not invent license numbers, tax IDs, SSNs, financial statements, or signatures.
+- If the PDF has a signature or producer certification section, leave it empty.
